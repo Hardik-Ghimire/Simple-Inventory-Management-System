@@ -1,0 +1,8 @@
+Vitamin C Serum, Garnier,158, 1000, France
+Skin Cleanser, Cetaphil,140, 280, Switzerland
+Sunscreen, Aqualogica,196, 700, India
+Moisturizing Cream, Nivea,122, 400, Germany
+Face Toner, Thayers,263, 950, USA
+Aloe Vera Gel, Nature Republic,221, 600, South Korea
+Night Cream, Olay,56, 850, UK
+
